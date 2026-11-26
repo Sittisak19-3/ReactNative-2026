@@ -94,6 +94,35 @@ export default function Index() {
       >
         <Text style={styles.linkText}>Ex12</Text>
       </TouchableOpacity>
+
+      <TouchableOpacity
+        style={[styles.link, { backgroundColor: "#8D6E63" }]}
+        onPress={() => router.push("/test-components")}
+      >
+        <Text style={styles.linkText}>Test Components</Text>
+      </TouchableOpacity>
+
+      <TouchableOpacity
+        style={[styles.link, { backgroundColor: "#00897B" }]}
+        onPress={() => router.push("/travel")}
+      >
+        <Text style={styles.linkText}>Travel</Text>
+      </TouchableOpacity>
+
+      <TouchableOpacity
+        style={[styles.link, { backgroundColor: "#1E88E5" }]}
+        onPress={() => router.push("/resort")}
+      >
+        <Text style={styles.linkText}>Resort</Text>
+      </TouchableOpacity>
+
+      <TouchableOpacity
+        style={[styles.link, { backgroundColor: "#FF7043" }]}
+        onPress={() => router.push("/review")}
+      >
+        <Text style={styles.linkText}>Review</Text>
+      </TouchableOpacity>
+      
     </ScrollView>
   );
 }
