@@ -95,6 +95,13 @@ export default function Index() {
         <Text style={styles.linkText}>Ex12</Text>
       </TouchableOpacity>
 
+       <TouchableOpacity
+  style={[styles.link, { backgroundColor: "#FFCB65" }]}
+  onPress={() => router.push("/extra")}
+>
+  <Text style={styles.linkText}>Extra</Text>
+</TouchableOpacity>
+
       <TouchableOpacity
         style={[styles.link, { backgroundColor: "#8D6E63" }]}
         onPress={() => router.push("/test-components")}
