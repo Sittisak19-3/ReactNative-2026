@@ -137,6 +137,13 @@ export default function Index() {
   <Text style={styles.linkText}>Health</Text>
 </TouchableOpacity>
 
+<TouchableOpacity
+  style={[styles.link, { backgroundColor: "#26A69A" }]}
+  onPress={() => router.push("/home")}
+>
+  <Text style={styles.linkText}>Home</Text>
+</TouchableOpacity>
+
       
     </ScrollView>
   );
